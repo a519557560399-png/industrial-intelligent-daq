@@ -51,3 +51,9 @@ ESP32 firmware simulation using DHT22, MPU6050 and potentiometers representing p
 ## Note
 
 The ESP32 implementation was tested in Wokwi simulation. Physical industrial hardware validation has not been performed.
+
+## Project Files
+
+- [CodeBlocks Embedded C](CodeBlocks_Embedded_C/)
+- [ESP32 Wokwi Implementation](ESP32_Wokwi/)
+- [Project Documentation](Documentation/Industrial_Intelligent_DAQ_Project_Report.docx)
